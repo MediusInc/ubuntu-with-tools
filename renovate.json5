@@ -4,6 +4,9 @@
     "config:recommended"
   ],
   dependencyDashboardLabels: ["dependencies"],
+  assignees: [
+    'rkolesa-medius',
+  ],
   "customManagers": [
     {
       "customType": "regex",
