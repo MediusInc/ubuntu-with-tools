@@ -17,9 +17,9 @@ ARG JUST_RELEASE="1.59.0"
 # renovate: datasource=github-releases depName=telepresenceio/telepresence versioning=semver
 ARG TELEPRESENCE_RELEASE="v2.34.1"
 # renovate: datasource=github-releases depName=argoproj/argo-cd versioning=semver
-ARG ARGO_CD_RELEASE="v3.6.4"
+ARG ARGO_CD_RELEASE="v3.6.6"
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli versioning=semver extractVersion=^v(?<version>.+)$
-ARG GLAB_RELEASE="1.135.0"
+ARG GLAB_RELEASE="1.138.0"
 
 #     _    ____  __  __
 #    / \  |  _ \|  \/  |
