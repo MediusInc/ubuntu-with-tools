@@ -151,7 +151,7 @@ ADD gpg/helm-secrets.gpg /tmp/gpg/.gnupg/helm-secrets.gpg
 
 ARG HELM_SECRETS_RELEASE
 ARG DEBIAN_FRONTEND=noninteractive
-SHELL ["/bin/bash", "-o", "pipefail", "-c"]
+# no SHELL: it is persisted in the image config, so every image built FROM this one would run its RUNs with it
 RUN apt-get update \
   && apt-get upgrade -y \
   && apt-get install -y \
