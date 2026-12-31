@@ -15,7 +15,7 @@ ARG CRANE_RELEASE="v0.22.1"
 # renovate: datasource=github-releases depName=casey/just versioning=semver
 ARG JUST_RELEASE="1.60.0"
 # renovate: datasource=github-releases depName=telepresenceio/telepresence versioning=semver
-ARG TELEPRESENCE_RELEASE="v2.35.1"
+ARG TELEPRESENCE_RELEASE="v2.36.0"
 # renovate: datasource=github-releases depName=argoproj/argo-cd versioning=semver
 ARG ARGO_CD_RELEASE="v3.6.7"
 # renovate: datasource=gitlab-releases depName=gitlab-org/cli versioning=semver extractVersion=^v(?<version>.+)$
